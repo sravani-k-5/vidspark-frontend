@@ -11,7 +11,7 @@ const Music = () => {
   // Fetch videos from the server
   const fetchVideos = async () => {
     try {
-      const response = await fetch("https://vidspark-backend.onrender.com/videos?vidcategory=podcasts");
+      const response = await fetch("https://vidspark-backend.onrender.com/videos?vidcategory=Podcasts");
       const data = await response.json();
       console.log(data)
       console.log("Fetched Videos:", data); // Debugging
@@ -122,7 +122,7 @@ const Music = () => {
               <FaTimes />
             </button>
             <video controls autoPlay className="theater-video">
-              <source src={activeVideo.videoUrl} type="video/mp4" />
+              <source src={activeVideo.url} type="video/mp4" />
             </video>
             <div className="buttons">
               <button className="like-button" onClick={() => toggleLikeVideo(activeVideo._id)}>

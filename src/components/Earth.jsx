@@ -43,14 +43,14 @@ const MainPage = () => {
               <h1>vidspark</h1>
             </div>
 
-            <div className="search-form">
+            {/* <div className="search-form">
               <input
                 className="form-control"
                 placeholder="Search"
                 aria-label="Search"
                 type="search"
               />
-            </div>
+            </div> */}
 
             <div className="right-section">
               <Dropdown>

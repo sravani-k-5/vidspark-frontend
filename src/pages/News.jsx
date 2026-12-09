@@ -9,7 +9,7 @@ const News = () => {
   // Fetch videos from the server
   const fetchVideos = async () => {
     try {
-      const response = await fetch("https://vidspark-backend.onrender.com/videos?vidcategory=news");
+      const response = await fetch("https://vidspark-backend.onrender.com/videos?vidcategory=News");
       const data = await response.json();
       setVideos(data);
     } catch (error) {
